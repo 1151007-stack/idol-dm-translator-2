@@ -1,0 +1,102 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --font-sans: "Plus Jakarta Sans", "Noto Sans TC", "Noto Sans KR", -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+    /* Default Theme: Bubble Sky Blue */
+    --accent: #0284c7;
+    --accent-hover: #0369a1;
+    --accent-soft: #e0f2fe;
+    --accent-soft-hover: #bae6fd;
+    --accent-text: #0369a1;
+    --accent-border: #7dd3fc;
+    --accent-on-solid: #ffffff;
+  }
+
+  [data-theme="weverse"] {
+    --accent: #059669;
+    --accent-hover: #047857;
+    --accent-soft: #d1fae5;
+    --accent-soft-hover: #a7f3d0;
+    --accent-text: #047857;
+    --accent-border: #6ee7b7;
+    --accent-on-solid: #ffffff;
+  }
+
+  [data-theme="rose"] {
+    --accent: #e11d48;
+    --accent-hover: #be123c;
+    --accent-soft: #ffe4e6;
+    --accent-soft-hover: #fecdd3;
+    --accent-text: #be123c;
+    --accent-border: #fda4af;
+    --accent-on-solid: #ffffff;
+  }
+
+  [data-theme="lavender"] {
+    --accent: #7c3aed;
+    --accent-hover: #6d28d9;
+    --accent-soft: #ede9fe;
+    --accent-soft-hover: #ddd6fe;
+    --accent-text: #6d28d9;
+    --accent-border: #c4b5fd;
+    --accent-on-solid: #ffffff;
+  }
+
+  [data-theme="butter"] {
+    --accent: #b45309;
+    --accent-hover: #92400e;
+    --accent-soft: #fef3c7;
+    --accent-soft-hover: #fde68a;
+    --accent-text: #92400e;
+    --accent-border: #fcd34d;
+    --accent-on-solid: #ffffff;
+  }
+
+  [data-theme="midnight"] {
+    --accent: #38bdf8;
+    --accent-hover: #0ea5e9;
+    --accent-soft: rgba(56, 189, 248, 0.14);
+    --accent-soft-hover: rgba(56, 189, 248, 0.22);
+    --accent-text: #7dd3fc;
+    --accent-border: rgba(56, 189, 248, 0.35);
+    --accent-on-solid: #0f172a;
+  }
+
+  html {
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    margin: 0;
+    background-color: #f8fafc;
+    color: #0f172a;
+  }
+
+  html.dark body {
+    background-color: #0b1120;
+    color: #f1f5f9;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.font-mono-num {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

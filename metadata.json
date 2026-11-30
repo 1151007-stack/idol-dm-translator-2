@@ -1,0 +1,8 @@
+{
+  "name": "Remix StarNote — 愛豆泡泡 / Weverse DM 追星翻譯筆記",
+  "description": "專為追星族打造的韓文聊天室截圖精準繁中翻譯、偶像回覆韓文生成器與訂閱天數紀念工具。",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
